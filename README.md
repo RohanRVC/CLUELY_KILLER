@@ -1,4 +1,4 @@
-# Meeting Copilot
+# Cluely Killer
 
 **Live meeting transcription with a "What do I say next?" button.**
 
@@ -9,7 +9,7 @@
 
 Built by [**Rivac AI Labs**](https://rivaclabs.com/), the AI agency that stays accountable after launch.
 
-![Meeting Copilot: chat history, live transcript, and the answer to "What do I say next?"](docs/screenshot.png)
+![Cluely Killer: chat history, live transcript, and the answer to "What do I say next?"](docs/screenshot.png)
 
 [Features](#features) · [Run it locally](#run-it-locally) · [How to use](#how-to-use) ·
 [Privacy](#where-your-data-goes) · [Rivac AI Labs](#about-rivac-ai-labs)
@@ -65,8 +65,8 @@ Sign in with your claude.ai account. No API key is needed.
 ### 3. Download and start
 
 ```
-git clone https://github.com/Rivac-AI-Labs/meeting-copilot.git
-cd meeting-copilot
+git clone https://github.com/RohanRVC/CLUELY_KILLER.git
+cd CLUELY_KILLER
 .\start.bat
 ```
 
